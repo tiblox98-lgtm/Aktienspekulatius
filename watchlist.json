@@ -6,12 +6,11 @@
     "yearlow": true,
     "symbol": "VOW3",
     "name": "Volkswagen AG Preferred Stock",
-    "price": 68.66,
+    "price": 69.58,
     "low52": 61.62,
     "notified": false,
-    "prev_close": 69.44,
+    "prev_close": 68.66,
     "history": [
-      75.019997,
       73.82,
       73.3,
       72.42,
@@ -100,7 +99,8 @@
       67.3,
       68.32,
       69.44,
-      68.66
+      68.66,
+      69.58
     ],
     "hit": false,
     "hit_reasons": []
